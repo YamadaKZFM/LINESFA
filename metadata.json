@@ -1,0 +1,5 @@
+{
+  "name": "SalesCRM Line Bot",
+  "description": "A Salesforce-integrated CRM interface modeled after the LINE messaging app, featuring rich data visualization and chat-based management.",
+  "requestFramePermissions": []
+}
